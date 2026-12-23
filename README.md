@@ -1,6 +1,6 @@
 # Reasoning Engine — Moteur de Raisonnement Unifié
 
-[![CI](https://github.com/MamenChahdDhikra/finalpro/actions/workflows/ci.yml/badge.svg)](https://github.com/MamenChahdDhikra/finalpro/actions/workflows/ci.yml)
+[![CI](https://github.com/MamenChahdDhikra/reasoning-engine/actions/workflows/ci.yml/badge.svg)](https://github.com/MamenChahdDhikra/reasoning-engine/actions/workflows/ci.yml)
 
 Moteur de raisonnement multi-paradigmes en **Python pur** (aucune dépendance
 externe), developed from the original TP exercises of the course
